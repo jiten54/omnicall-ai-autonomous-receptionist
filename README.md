@@ -1,4 +1,5 @@
 # OmniCall AI – Autonomous Receptionist Platform
+<img width="1920" height="1080" alt="Screenshot 2026-06-23 173312" src="https://github.com/user-attachments/assets/7f2e8716-2620-43ee-be48-30a4caab272c" />
 
 ## Overview
 
